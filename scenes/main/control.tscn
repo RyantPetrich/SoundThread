@@ -197,6 +197,7 @@ offset_right = -8.0
 offset_bottom = 35.0
 grow_horizontal = 2
 flat = true
+prefer_global_menu = false
 
 [node name="FileButton" type="PopupMenu" parent="MenuBar"]
 title = "File"
